@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I build backends, mostly in Python, and lately I've been deep in RAG. My latest is **[DeskGuard](https://github.com/anant-jp2007/DeskGuard)**, a bank chatbot that checks its own answers before it gives them.
+I build backends, and lately I've been deep in RAG. My latest is **[DeskGuard](https://github.com/anant-jp2007/DeskGuard)**, a bank chatbot that checks its own answers before it gives them.
 
 <p>
 <picture>
