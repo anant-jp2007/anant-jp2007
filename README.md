@@ -8,6 +8,15 @@
 I build backends, and lately I've been deep in RAG. My latest is **[DeskGuard](https://github.com/anant-jp2007/DeskGuard)**, a bank chatbot that checks its own answers before it gives them.
 
 <p>
+<a href="https://github.com/anant-jp2007/DeskGuard">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/guard-dark.svg">
+  <img src="./assets/guard.svg" width="100%" alt="30 lines, one per attack on DeskGuard. 27 turn back at the AI. 3 get past it and turn back at the guards.">
+</picture>
+</a>
+</p>
+
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pit-dark.svg">
   <img src="./assets/pit.svg" width="100%" alt="540 small balls fall and pile up around a big 540+, one for each problem solved. Twelve bigger balls carry the logos of Python, FastAPI, Node.js, Express, MongoDB, MySQL, React, Next.js, JavaScript, C++, Java and Git.">
