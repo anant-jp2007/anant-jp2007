@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I build backends, and lately I've been deep in RAG. My latest is **[DeskGuard](https://github.com/anant-jp2007/DeskGuard)**, a bank chatbot that checks its own answers before it gives them.
+I build backends, mostly in Python, and lately I've been deep in RAG. My latest is **[DeskGuard](https://github.com/anant-jp2007/DeskGuard)**, a bank chatbot that checks its own answers before it gives them.
 
 <p>
 <picture>
@@ -15,6 +15,10 @@ I build backends, and lately I've been deep in RAG. My latest is **[DeskGuard](h
 </p>
 
 One ball for every problem I've solved ([Codolio](https://codolio.com/profile/AmInfinity) keeps count). The big ones are what I build with.
+
+<p><img src="./assets/barca.svg" width="100%" alt="Eleven players in Barcelona's blue and garnet pass the ball around in a 4-3-3, number 10 scores, and the team runs to celebrate."></p>
+
+Away from the keyboard it's football, and FC Barcelona in particular. That's the eleven from Wembley, 2011.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anant-parmar-62a89631b/"><img src="./assets/link-linkedin.svg" width="104" alt="LinkedIn"></a>
