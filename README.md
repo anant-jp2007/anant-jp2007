@@ -19,7 +19,7 @@ I build backends, and lately I've been deep in RAG. My latest is **[DeskGuard](h
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pit-dark.svg">
-  <img src="./assets/pit.svg" width="100%" alt="540 small balls fall and pile up around a big 540+, one for each problem solved. Twelve bigger balls carry the logos of Python, FastAPI, Node.js, Express, MongoDB, MySQL, React, Next.js, JavaScript, C++, Java and Git.">
+  <img src="./assets/pit.svg" width="100%" alt="600 small balls fall and pile up around a big 600+, one for each problem solved. Twelve bigger balls carry the logos of Python, FastAPI, Node.js, Express, MongoDB, MySQL, React, Next.js, JavaScript, C++, Java and Git.">
 </picture>
 </p>
 
